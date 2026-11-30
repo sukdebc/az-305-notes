@@ -1,8 +1,10 @@
 # Logging and Monitoring Design
 
----
+Azure Monitor • Metrics • Logs • Log Analytics • Diagnostic Settings • Alerts • Application Insights • Monitoring Strategy
 
 Design monitoring around the questions the operations team needs to answer: is the service available, is it performing within target, what changed, and where is the failure? Collecting everything is not automatically a good design. Choose signals, destinations, retention and alerting based on operational, security and compliance requirements.
+
+---
 
 ## Azure Monitor data model
 

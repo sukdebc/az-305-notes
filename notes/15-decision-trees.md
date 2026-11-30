@@ -1,8 +1,10 @@
 # AZ-305 Decision Trees
 
----
+Identity • Governance • Data Storage • Business Continuity • Compute • Application Architecture • Migration • Networking
 
 Use these as quick selection paths when a scenario gives you a requirement and asks for the most appropriate Azure design. Start with the constraint that matters most: compatibility, control, availability, latency, scale, security or cost. Then confirm SKU, region and feature dependencies in the relevant domain note.
+
+---
 
 ## 1. Identity and access
 

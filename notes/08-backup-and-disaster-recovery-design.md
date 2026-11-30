@@ -1,6 +1,6 @@
 # Backup and Disaster Recovery Design
 
----
+Azure Backup • Recovery Services Vault • Backup Vault • Azure Site Recovery • RPO • RTO • Replication • Recovery Design
 
 Backup and disaster recovery solve related but different problems:
 
@@ -8,6 +8,8 @@ Backup and disaster recovery solve related but different problems:
 - **Disaster recovery (DR)** restores service after a major outage, usually by replicating workloads to another location and failing over.
 
 Replication is not a substitute for backup. Corruption or malicious deletion can be replicated to the secondary environment.
+
+---
 
 ## Start with RPO and RTO
 

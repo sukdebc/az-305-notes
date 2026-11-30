@@ -1,10 +1,12 @@
 # Application Architecture Design
 
----
+Azure Service Bus • Event Grid • Event Hubs • API Management • Logic Apps • SignalR • Caching • Messaging Patterns
 
 Choose an integration pattern from the communication requirement first: synchronous request/response, reliable command processing, event notification or high-volume streaming. Then select the Azure service that provides the required delivery, ordering, replay, throughput and operational model.
 
 This note covers messaging, event-driven architecture, API integration and caching. Compute hosting is in [Note 10 – Compute Design](10-compute-design.md); data integration and analytics pipelines are in [Note 07 – Data Integration and Analytics](07-data-integration-and-analytics.md).
+
+---
 
 ## Start with the interaction pattern
 

@@ -1,10 +1,12 @@
 # Compute Design
 
----
+Azure Virtual Machines • Containers • Azure Kubernetes Service • App Service • Azure Functions • Batch • Compute Selection
 
 Choose compute from the workload's operating model, control requirements, scaling pattern and operational capacity. The main decision is how much of the runtime and infrastructure the team needs to manage.
 
 This note covers virtual machines, containers, platform-hosted applications, serverless functions and batch processing. Application integration patterns are in [Note 11 – Application Architecture Design](11-application-architecture-design.md); availability design is in [Note 09 – High Availability Design](09-high-availability-design.md).
+
+---
 
 ## Start with the workload
 

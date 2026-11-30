@@ -1,8 +1,10 @@
 # Migration Design
 
----
+Cloud Adoption Framework • Azure Migrate • Migration Strategies • Data Migration • Storage Mover • Modernisation • Workload Assessment
 
 Migration design is not just choosing a tool to copy servers or data. First establish what exists, why it should move, its dependencies and constraints, then choose a target architecture and a migration path that meets downtime, risk and business requirements.
+
+---
 
 ## 1. Migration strategy: decide what happens to each workload
 

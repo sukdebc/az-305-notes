@@ -1,8 +1,10 @@
 # Relational Data Design
 
----
+Azure SQL Database • SQL Managed Instance • SQL Server on Azure VMs • Database Platform Selection • Performance • Availability • Security
 
 Choose the database platform from the workload's engine compatibility, operating model, performance profile, scale pattern and recovery requirements. Don't start with the biggest SKU.
+
+---
 
 ## 1. Choose the database platform
 

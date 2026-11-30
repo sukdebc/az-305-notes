@@ -1,10 +1,12 @@
 # Governance and Compliance Design
 
+Management Groups • Subscriptions • Azure Policy • RBAC • Resource Locks • Tags • Governance Baselines • Compliance
+
+Azure governance is mainly about applying consistent controls across the resource hierarchy without making every workload team manage those controls independently.
+
 ---
 
 ## Start with the governance boundary
-
-Azure governance is mainly about applying consistent controls across the resource hierarchy without making every workload team manage those controls independently.
 
 | Scope | Use it for | Design point |
 |---|---|---|

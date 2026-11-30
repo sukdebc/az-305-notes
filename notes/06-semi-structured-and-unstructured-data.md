@@ -1,8 +1,10 @@
 # Semi-structured and Unstructured Data Design
 
----
+Blob Storage • Azure Files • Data Lake Storage • Cosmos DB • Access Patterns • Redundancy • Data Protection
 
 Choose storage from the access pattern and data shape: object access, file-system access, key/value lookup or globally distributed document queries. Then size for throughput, latency, capacity, redundancy and protection. Cheap capacity is not useful if retrieval, transactions or recovery do not meet the workload requirements.
+
+---
 
 ## 1. Choose the storage service
 

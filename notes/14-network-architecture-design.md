@@ -1,8 +1,10 @@
 # Network Architecture Design
 
----
+Virtual Networks • Subnets • Peering • VPN Gateway • ExpressRoute • Azure Firewall • Application Gateway • Private Link • DNS
 
 Design the network around required traffic flows: who needs to connect, from where, to which service, over which path, and with what security and performance requirements. Then choose the topology, connectivity, routing and protection services. Avoid adding network appliances or complex topology without a requirement.
+
+---
 
 ## 1. Start with the network boundary
 

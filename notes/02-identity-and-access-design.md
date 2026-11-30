@@ -1,8 +1,10 @@
 # Identity and Access Design
 
----
+Microsoft Entra ID • Authentication • Authorisation • Managed Identities • Service Principals • Conditional Access • Azure RBAC • External Identities
 
 Identity is the primary security boundary for Azure workloads. Design access around **who or what is requesting access, which resource they need, and what they are allowed to do**.
+
+---
 
 ## Authentication and authorisation
 

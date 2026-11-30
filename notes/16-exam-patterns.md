@@ -1,8 +1,10 @@
 # AZ-305 Exam Patterns
 
----
+Scenario Analysis • Requirement Mapping • Service Selection • Constraints • SKU Choices • Common Exam Traps • Architecture Trade-offs
 
 Use this as a scenario-reading guide, not another service catalogue. The decision trees help narrow the service; these patterns help identify the constraint the question is really testing. In each scenario, separate the stated requirement from assumptions that are not actually given.
+
+---
 
 ## 1. Read the requirement before choosing a service
 

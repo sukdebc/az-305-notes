@@ -1,10 +1,12 @@
 # High Availability Design
 
----
+Availability Zones • Availability Sets • VM Scale Sets • App Service • SQL Availability • Cosmos DB • Redundancy • Failover
 
 High availability (HA) keeps a workload running when a component or location fails. The design goal is to remove single points of failure and reduce the impact of planned maintenance and unplanned faults.
 
 This note focuses on availability within compute, relational databases and semi-structured/unstructured data. Backup and regional disaster recovery are covered in [Note 08 – Backup and Disaster Recovery Design](08-backup-and-disaster-recovery-design.md). Network traffic distribution is covered in [Note 14 – Network Architecture Design](14-network-architecture-design.md).
+
+---
 
 ## Start with the failure boundary
 

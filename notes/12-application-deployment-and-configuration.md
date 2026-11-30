@@ -1,10 +1,12 @@
 # Application Deployment and Configuration
 
----
+Infrastructure as Code • ARM Templates • Bicep • Deployment Stacks • App Configuration • Key Vault • CI/CD • Deployment Slots
 
 Separate application code, infrastructure, environment configuration and secrets. Automate repeatable deployments through a pipeline, validate changes before production, and make rollback practical.
 
 This note covers configuration management and automated deployment. Application integration services are in [Note 11 – Application Architecture Design](11-application-architecture-design.md); identity and secret protection are covered in [Note 02 – Identity and Access Design](02-identity-and-access-design.md).
+
+---
 
 ## Separate configuration from code
 

@@ -1,10 +1,12 @@
 # Data Integration and Analytics Design
 
+Azure Data Factory • Event Hubs • Stream Analytics • Databricks • Synapse Analytics • Azure Data Explorer • Data Pipelines
+
+Choose the service from the workload, not from the fact that it handles data.
+
 ---
 
 ## Start with the data movement pattern
-
-Choose the service from the workload, not from the fact that it handles data.
 
 | Requirement | Typical choice | Why |
 |---|---|---|

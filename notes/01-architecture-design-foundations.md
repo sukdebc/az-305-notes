@@ -1,10 +1,12 @@
 # Architecture Design Foundations
 
----
+Business Requirements • Well-Architected Framework • Design Principles • Reliability • Security • Cost Optimisation • Operational Excellence
 
 Start with the business requirements. The same Azure service may suit one workload and be a poor fit for another because its availability, security, performance, cost or operational needs differ.
 
 This note covers design principles that apply across the AZ-305 domains. Later notes look at the service choices in more detail.
+
+---
 
 ## Start with the workload requirements
 

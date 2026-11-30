@@ -1,10 +1,12 @@
 # Azure Service Tiers and Capacity Choices
 
----
+Service Tiers • SKUs • Capacity Limits • Networking Features • Availability • Storage • Compute • Azure Service Comparisons
 
 This is the only place tier, SKU and capacity tables live. The domain notes explain the reasoning and link here. Do not choose from the tier name alone: find the feature, limit or network requirement that rules a tier out.
 
 Preview status and retirement dates are as of November 2026.
+
+---
 
 ## Relational databases
 
